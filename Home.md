@@ -1,0 +1,15 @@
+# Welcome to bitcoin++ conference series!
+
+Bitcoin++ is a developer-focused conference series dedicated to advancing Bitcoin technology through in-depth lectures and hands-on workshops. Emphasizing small, focused audiences, the series fosters deep dives into cutting-edge Bitcoin developments. 
+
+Since its inception in June 2022, Bitcoin++ has hosted events in global tech hubs, including Austin, Mexico City, Berlin, and Buenos Aires. Each conference centers on specific themes such as on-chain privacy, Layer 2 solutions, and e-cash, attracting experts, educators, and builders from the Bitcoin ecosystem to share insights and onboard developers and users. 
+
+For more information on upcoming events, past conferences, and resources, visit the official Bitcoin++ website at https://btcpp.dev/. Stay updated by following their Twitter account and exploring their YouTube channel for recorded sessions and additional content.
+
+## Upcoming Conferences:
+* Hackathon Edition - Florianopolis, Brasil - Feb 19 - 22, 2025 - https://btcpp.dev/conf/floripa
+* Mempools + Mining Edition - Austin, Texas - May 7 - 9, 2025 - https://btcpp.dev/conf/atx25
+
+
+## Past Conferences:
+* Bootstrapping Bitcoin Dev - Austin, TX - June 2022
