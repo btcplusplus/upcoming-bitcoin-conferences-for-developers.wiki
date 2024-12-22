@@ -11,5 +11,13 @@ For more information on upcoming events, past conferences, and resources, visit 
 * Mempools + Mining Edition - Austin, Texas - May 7 - 9, 2025 - https://btcpp.dev/conf/atx25
 
 
+
 ## Past Conferences:
 * Bootstrapping Bitcoin Dev - Austin, TX - June 2022
+* Onchain Privacy - CDMX - December 2022
+* Layer 2s - Austin, TX - April 2023
+* nix-bitcoin - Berlin Germany - October 2023
+* Payments - Buenos Aires Argentina - February 2024
+* Script - Austin, TX - May 2024
+* ecash - Berlin Germany - October 2024
+
