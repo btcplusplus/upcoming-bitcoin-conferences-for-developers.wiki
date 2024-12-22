@@ -21,22 +21,22 @@ Bitcoin transactions get made but how do they get into blocks? What is this "pol
 * [Sponsor](mailto:sponsor@btcpp.dev)
 ### freedom Edition - Riga, Latvia - August 2025
 * [Get your tickets](https://btcpp.dev/)
-* [Volunteer]() 
+* [Volunteer](https://ykdl62lcpgz.typeform.com/to/xjjI92OT) 
 * [Lecture]()
 * [Sponsor](mailto:sponsor@btcpp.dev)
 ### lightning++ edition - Berlin, Germany - October 2025
 * [Get your tickets](https://btcpp.dev)
-* [Volunteer]() 
+* [Volunteer](https://ykdl62lcpgz.typeform.com/to/xjjI92OT) 
 * [Lecture]()
 * [Sponsor](mailto:sponsor@btcpp.dev)
 ### scaling (zk + L2s) edition - Istanbul, Turkiye - September 2025
 * [Get your tickets](https://btcpp.dev)
-* [Volunteer]() 
+* [Volunteer](https://ykdl62lcpgz.typeform.com/to/xjjI92OT) 
 * [Lecture]()
 * [Sponsor](mailto:sponsor@btcpp.dev)
 ### sovereignty edition - Taipei, Taiwan - December 2025
 * [Get your tickets](https://btcpp.dev/)
-* [Volunteer]() 
+* [Volunteer](https://ykdl62lcpgz.typeform.com/to/xjjI92OT) 
 * [Lecture]()
 * [Sponsor](mailto:sponsor@btcpp.dev)
 
