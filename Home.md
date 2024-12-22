@@ -13,11 +13,11 @@ For more information on upcoming events, past conferences, and resources, visit 
 
 
 ## Past Conferences:
-* Bootstrapping Bitcoin Dev - Austin, TX - June 2022
-* Onchain Privacy - CDMX - December 2022
-* Layer 2s - Austin, TX - April 2023
-* nix-bitcoin - Berlin Germany - October 2023
-* Payments - Buenos Aires Argentina - February 2024
-* Script - Austin, TX - May 2024
-* ecash - Berlin Germany - October 2024
+* Bootstrapping Bitcoin Dev - Austin, TX - June 2022 - [View Videos](https://www.youtube.com/watch?v=gI6CeAGhFjE&list=PLHhfnB1Uefkolyc9z03BKsWsnzvZoKYKf)
+* Onchain Privacy - CDMX - December 2022 - [View Videos](https://www.youtube.com/watch?v=kCON4wuecOw&list=PLHhfnB1Uefkor98E-ikci_sUtUKKYYSDA)
+* Layer 2s - Austin, TX - April 2023 - https://btcpp.dev/static/atx23
+* nix-bitcoin - Berlin Germany - October 2023 - https://btcpp.dev/conf/berlin23
+* Payments - Buenos Aires Argentina - February 2024 - https://btcpp.dev/conf/ba24
+* Script - Austin, TX - May 2024 - https://btcpp.dev/conf/atx24
+* ecash - Berlin Germany - October 2024 - https://btcpp.dev/conf/berlin24
 
