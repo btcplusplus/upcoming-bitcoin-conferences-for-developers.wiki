@@ -11,23 +11,23 @@ For more information on upcoming events, past conferences, and resources, visit 
 The Bitcoin network never goes down, and neither do its builders. Join us in February down in one of Brazil's nicest beach towns to make friends, build something cool, and get to know the local Brazilian builders community.
 * [Get your tickets](https://btcpp.dev/conf/floripa)
 * [Volunteer Application](https://www.cognitoforms.com/Btcplusplus/VolunteerApplication) 
-* [Apply to Present a workshop](https://ykdl62lcpgz.typeform.com/btcpp-floripa)
+* [Speaker's Application](https://www.cognitoforms.com/Btcplusplus/SpeakersPresentationApplication)
 * [Sponsorship Opportunities](https://www.cognitoforms.com/Btcplusplus/SponsorshipInquiry)
 ### mempools + mining Edition - Austin, Texas - May 7 - 9, 2025
 Bitcoin transactions get made but how do they get into blocks? What is this "policy" that everyone seems to be talking about? Join us in Austin Spring 2025 to delve deep into how our transactions move through time and space to reach the next block.
 * [Get your tickets](https://btcpp.dev/conf/atx25)
 * [Volunteer Application](https://www.cognitoforms.com/Btcplusplus/VolunteerApplication) 
-* [Apply to Lecture](https://ykdl62lcpgz.typeform.com/btcpp-atx25)
+* [Speaker's Application](https://www.cognitoforms.com/Btcplusplus/SpeakersPresentationApplication)
 * [Sponsorship Opportunities](https://www.cognitoforms.com/Btcplusplus/SponsorshipInquiry)
 ### freedom Edition - Riga, Latvia - August 2025
 * [Get your tickets](https://btcpp.dev/)
 * [Volunteer Application](https://www.cognitoforms.com/Btcplusplus/VolunteerApplication) 
-* [Apply to Lecture](https://ykdl62lcpgz.typeform.com/to/FvESMH0H)
+* [Speaker's Application](https://www.cognitoforms.com/Btcplusplus/SpeakersPresentationApplication)
 * [Sponsorship Opportunities](https://www.cognitoforms.com/Btcplusplus/SponsorshipInquiry)
 ### lightning++ edition - Berlin, Germany - October 2025
 * [Get your tickets](https://btcpp.dev)
 * [Volunteer Application](https://www.cognitoforms.com/Btcplusplus/VolunteerApplication) 
-* [Apply to Lecture](https://ykdl62lcpgz.typeform.com/to/FvESMH0H)
+* [Speaker's Application](https://www.cognitoforms.com/Btcplusplus/SpeakersPresentationApplication)
 * [Sponsorship Opportunities](https://www.cognitoforms.com/Btcplusplus/SponsorshipInquiry)
 ### scaling (zk + L2s) edition - Istanbul, Turkiye - September 2025
 * [Get your tickets](https://btcpp.dev)
@@ -37,7 +37,7 @@ Bitcoin transactions get made but how do they get into blocks? What is this "pol
 ### sovereignty edition - Taipei, Taiwan - December 2025
 * [Get your tickets](https://btcpp.dev/)
 * [Volunteer Application](https://www.cognitoforms.com/Btcplusplus/VolunteerApplication) 
-* [Apply to Lecture](https://ykdl62lcpgz.typeform.com/to/FvESMH0H)
+* [Speaker's Application](https://www.cognitoforms.com/Btcplusplus/SpeakersPresentationApplication)
 * [Sponsorship Opportunities](https://www.cognitoforms.com/Btcplusplus/SponsorshipInquiry)
 
 ## Past Conferences:
